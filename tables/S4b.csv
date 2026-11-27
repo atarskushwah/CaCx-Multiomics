@@ -1,0 +1,6 @@
+Gene 1,Gene 2,Pearson R,P value
+KRT5,KRT6A,0.857,9e-89
+PKP1,KRT5,0.841,1.54e-82
+S100A8,S100A9,0.958,3.01e-166
+DES,CNN1,0.789,7.07e-66
+OGN,Tested panel partners,,

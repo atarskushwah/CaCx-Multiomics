@@ -1,0 +1,19 @@
+FIGURES AND SOURCE DATA
+
+Figure 1. Expression and ordered FIGO stage in 250 primary cervical tumours. Each segment connects a gene’s unadjusted Spearman coefficient and its histology-adjusted rank-residual coefficient. The two panels share an x-axis scale and together show all 25 genes, ordered by unadjusted coefficient. A teal circle denotes the unadjusted coefficient and an ochre triangle denotes the histology-adjusted coefficient. Table 2 gives the nine unadjusted discoveries.
+Source: 03_PRIMARY_STAGE_REANALYSIS/Stage_25Gene_Combined_Results_n250.csv; coefficients and FDR cross-checked against patient-level VST and stage.
+Plot input: data/Figure_1.csv
+
+Figure 2. Candidate expression in relation to stromal score and DNA-based purity. Points are individual TCGA-CESC primary tumours. The upper row shows the RNA-based ESTIMATE stromal score (n = 304). The lower row shows the DNA-based ABSOLUTE tumour fraction (n = 178). Expression is on the primary-tumour-only variance-stabilised scale. Each row has its own horizontal units. Table 3 gives the corresponding adjusted coefficients.
+Source: 04_PRIMARY_TME_REANALYSIS/TCGA_TME_Candidate_Analysis_Matrix_304.csv; candidate expression and composition measures exported without identifiers.
+Plot input: data/Figure_2.csv
+
+Figure 3. DES expression and cohort-specific outcomes. Points show Cox hazard ratios per within-cohort standard deviation and lines show 95% confidence intervals on a logarithmic scale. TCGA-CESC models use overall survival (238 cases, 48 deaths), GSE44001 uses disease-free survival (300 cases, 38 events) and CGCI-HTMCP-CC uses overall survival (116 cases, 72 deaths). The adjusted models include age and FIGO stage in TCGA and stage group and tumour diameter in GSE44001. The dashed line denotes a hazard ratio of one.
+Source: 05_OTHER_RESULTS/S6_OS_Results_25genes.csv and 05_OTHER_RESULTS/S8_External_Validation_Reconstructed.csv; saved TCGA coefficients and cohort-specific external fits.
+Plot input: data/Figure_3.csv
+
+Supplementary Figure S1. Shared LGALS7/LGALS7B probe signal across cervical lesion categories in GSE63514. Boxes span the interquartile range, horizontal lines mark medians and whiskers extend to the most extreme observation within 1.5 interquartile ranges of each hinge. Points show individual specimens and distinguish dissection method. The left panel includes 24 normal, 14 CIN1, 22 CIN2, 40 CIN3 and 28 cancer specimens. The right panel retains the same non-cancer specimens and 20 laser-captured cancers. The eight whole-section specimens are all cancers. Probe 206400_at cannot resolve the two paralogues.
+Source: 05_OTHER_RESULTS/GSE63514_Shared_LGALS7_LGALS7B_Probe.csv and 05_OTHER_RESULTS/GSE63514_Phenotype.csv; accession-matched expression and dissection fields.
+Plot input: data/Figure_S1.csv
+
+Reproduction: from this directory run Rscript Plot_figures.R with ggplot2, patchwork and ragg installed. PNG files are 320 dpi; PDFs contain vector artwork.

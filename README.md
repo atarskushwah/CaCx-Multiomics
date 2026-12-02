@@ -1,4 +1,4 @@
-# Cellular and molecular heterogeneity in invasive cervical cancer
+# Histology and tissue composition in bulk transcriptomes of invasive cervical cancer
 
 Analysis data, code, figures and numerical results for the journal manuscript by Tanmay Singh Naruka, Manyata Srivastava, Shishir Singh, Monisha Banerjee and Atar Singh Kushwah. Each analysis has its own eligible population. The definitive stage analysis includes 250 stage-mapped primary tumours. The definitive ESTIMATE analysis includes all 304 primary tumours. Eight of 64 candidate–marker associations meet the 5% BH threshold under the corrected full network model in 176 complete cases.
 
@@ -37,3 +37,15 @@ Rscript --vanilla Plot_figures.R
 | [File manifest](SHA256SUMS.txt) | SHA-256 digests of the release files. Run `shasum -a 256 -c SHA256SUMS.txt` in a fresh checkout before regenerating artwork. |
 
 The 299-tumour historical stage summary can be checked at the level of its published test statistics. The original 299-sample expression-to-stage alignment and the panel-selection protocol were unavailable. The archived OncoDB summaries overlap TCGA. Original providers govern access to their resources. The public manuscript deposit is hosted at [atarskushwah/CaCx-Multiomics](https://github.com/atarskushwah/CaCx-Multiomics).
+
+## December 2026 manuscript review
+
+The [FIGO edition counts](provenance/FIGO-editions.csv) describe the 250 stage-eligible primary tumours. To reproduce them from the original annotated TCGA-CESC count object, run the following command.
+
+    Rscript scripts/figo-editions.R path/to/TCGA_CESC_raw.rds FIGO-editions.csv
+
+The [manuscript reference list](provenance/Manuscript-references.csv) follows the revised citation order. The original reference verification file records the earlier manuscript numbering.
+
+The [ESTIMATE signature check](provenance/ESTIMATE-signature-membership.csv) reports direct symbol membership for DES, CNN1, OGN and LGALS7B in the stromal and immune signatures. To reproduce it with estimate 1.0.13, run the following command.
+
+    Rscript scripts/estimate-membership.R ESTIMATE-signature-membership.csv

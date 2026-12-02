@@ -1,6 +1,6 @@
 FIGURES AND SOURCE DATA
 
-Figure 1. Expression and ordered FIGO stage in 250 primary cervical tumours. Each segment connects a gene’s unadjusted Spearman coefficient and its histology-adjusted rank-residual coefficient. The two panels share an x-axis scale and together show all 25 genes, ordered by unadjusted coefficient. A teal circle denotes the unadjusted coefficient and an ochre triangle denotes the histology-adjusted coefficient. Table 2 gives the nine unadjusted discoveries.
+Figure 1. Expression and ordered FIGO stage in 250 primary cervical tumours. Each segment connects a gene’s unadjusted Spearman coefficient and its histology-adjusted rank-residual coefficient. The two panels share an x-axis scale and together show all 25 genes, ordered by unadjusted coefficient. A teal circle denotes the unadjusted coefficient, and an ochre triangle denotes the histology-adjusted coefficient. Table 2 gives nine unadjusted discoveries.
 Source: 03_PRIMARY_STAGE_REANALYSIS/Stage_25Gene_Combined_Results_n250.csv; coefficients and FDR cross-checked against patient-level VST and stage.
 Plot input: data/Figure_1.csv
 

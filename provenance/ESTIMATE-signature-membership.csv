@@ -1,0 +1,9 @@
+"Estimate_version","Signature","Signature_genes","Candidate","Direct_member"
+"1.0.13","StromalSignature",141,"DES",FALSE
+"1.0.13","StromalSignature",141,"CNN1",FALSE
+"1.0.13","StromalSignature",141,"OGN",FALSE
+"1.0.13","StromalSignature",141,"LGALS7B",FALSE
+"1.0.13","ImmuneSignature",141,"DES",FALSE
+"1.0.13","ImmuneSignature",141,"CNN1",FALSE
+"1.0.13","ImmuneSignature",141,"OGN",FALSE
+"1.0.13","ImmuneSignature",141,"LGALS7B",FALSE

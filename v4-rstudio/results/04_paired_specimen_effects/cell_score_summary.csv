@@ -1,0 +1,16 @@
+"Method","MinCells","Gene","N","MedianDifference","Positive","Negative","Ties"
+"cell_score",10,"CNN1",3,1.21750707434315,3,0,0
+"cell_score",10,"DES",3,3.02835231411147,3,0,0
+"cell_score",10,"LGALS7",3,0.52176353150585,3,0,0
+"cell_score",10,"LGALS7B",3,0.167223045406303,3,0,0
+"cell_score",10,"OGN",3,0.123007178894873,3,0,0
+"cell_score",20,"CNN1",2,2.17072296874935,2,0,0
+"cell_score",20,"DES",2,2.93202142204268,2,0,0
+"cell_score",20,"LGALS7",3,0.52176353150585,3,0,0
+"cell_score",20,"LGALS7B",3,0.167223045406303,3,0,0
+"cell_score",20,"OGN",3,0.123007178894873,3,0,0
+"cell_score",30,"CNN1",2,2.17072296874935,2,0,0
+"cell_score",30,"DES",2,2.93202142204268,2,0,0
+"cell_score",30,"LGALS7",3,0.52176353150585,3,0,0
+"cell_score",30,"LGALS7B",3,0.167223045406303,3,0,0
+"cell_score",30,"OGN",3,0.123007178894873,3,0,0

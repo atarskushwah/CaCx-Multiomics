@@ -1,0 +1,16 @@
+Resource,Population,N,Definition
+TCGA-CESC,All raw records,309,Includes three solid-tissue normals and two metastatic specimens
+TCGA-CESC,Primary tumours,304,Sample type = Primary Tumor
+TCGA-CESC,Mapped FIGO stage,250,I 135 / II 61 / III 41 / IV 13
+TCGA-CESC,Positive OS follow-up,291,Primary tumours with vital status and positive time
+TCGA-CESC,Mapped stage and positive OS,238,48 deaths
+TCGA-CESC,ESTIMATE scores,304,304 matched IDs
+TCGA-CESC,Classifiable histology,299,249 squamous/adenosquamous and 50 adenocarcinomas
+TCGA-CESC,ABSOLUTE purity,178,DNA-based estimate available
+TCGA-CESC,Histology and ABSOLUTE purity,176,Complete cases for primary adjusted stromal analysis
+Archived stage series,Mapped stage in archived output,299,I 162 / II 69 / III 46 / IV 22
+GSE44001,DFS,300,38 events
+CGCI-HTMCP-CC,Patient export,123,116 with positive OS time and 72 deaths
+recount3,Pooled tumour–normal contrast,326,304 primary tumours; 3 TCGA and 19 GTEx normals
+recount3,TCGA-native sensitivity,307,304 primary tumours and 3 TCGA normals
+GSE63514,All specimens,128,120 laser-captured and eight whole-section cancers

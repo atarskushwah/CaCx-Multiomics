@@ -1,0 +1,7 @@
+.Rproj.user/
+.Rhistory
+.RData
+.project-library/
+inputs/mutations/
+inputs/single-cell/*.gz
+.DS_Store

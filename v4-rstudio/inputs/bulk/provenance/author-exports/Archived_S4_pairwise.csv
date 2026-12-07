@@ -1,0 +1,6 @@
+Gene 1,Gene 2,Pearson R,P value,Interpretive grouping,Multiplicity/interpretation note
+KRT5,KRT6A,0.857,9e-89,Squamous epithelial-differentiation axis,Descriptive co-expression; not used as independent validation.
+PKP1,KRT5,0.841,1.54e-82,Squamous epithelial-differentiation axis,Descriptive co-expression; not used as independent validation.
+S100A8,S100A9,0.958,3.01e-166,Inflammatory alarmin axis,Descriptive co-expression; not used as independent validation.
+DES,CNN1,0.789,7.07e-66,Stromal/contractile axis,Descriptive co-expression; not used as independent validation.
+OGN,Tested panel partners,,,ECM candidate,"OncoDB re-query returned undefined/unstable pairwise statistics, consistent with low/compressed OGN expression."

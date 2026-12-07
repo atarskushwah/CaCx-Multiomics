@@ -1,5 +1,9 @@
 # Histology and tissue composition in bulk transcriptomes of invasive cervical cancer
 
+## v4.0 RStudio reproduction
+
+The [v4.0 project](v4-rstudio/README.md) adds an R implementation of the E-MTAB-12305 single-cell analysis, the four-gene mutation recount, the revised Figure 5 and Supplementary Data S14–S18. It verifies the archived bulk results. Open [CaCx-v4.Rproj](v4-rstudio/CaCx-v4.Rproj) and follow the project README.
+
 Analysis data, code, figures and numerical results for the journal manuscript by Tanmay Singh Naruka, Manyata Srivastava, Shishir Singh, Monisha Banerjee and Atar Singh Kushwah. Each analysis has its own eligible population. The definitive stage analysis includes 250 stage-mapped primary tumours. The definitive ESTIMATE analysis includes all 304 primary tumours. Eight of 64 candidate–marker associations meet the 5% BH threshold under the corrected full network model in 176 complete cases.
 
 ## Reproduce the reported analyses

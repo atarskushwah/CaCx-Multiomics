@@ -1,0 +1,17 @@
+Original_FIGO,Mapped_FIGO,N
+Stage I,Stage I,5
+Stage IA,Stage I,1
+Stage IA2,Stage I,1
+Stage IB,Stage I,23
+Stage IB1,Stage I,71
+Stage IB2,Stage I,34
+Stage II,Stage II,4
+Stage IIA,Stage II,7
+Stage IIA1,Stage II,4
+Stage IIA2,Stage II,7
+Stage IIB,Stage II,39
+Stage III,Stage III,1
+Stage IIIA,Stage III,2
+Stage IIIB,Stage III,38
+Stage IVA,Stage IV,6
+Stage IVB,Stage IV,7

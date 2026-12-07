@@ -1,0 +1,19 @@
+Material,Verification
+Stage_25Gene_Combined_Results_n250.csv,Byte-identical to raw-input rerun. SHA-256 beff55c349a3d0f73df36a45cf3d460bb105479b2c130f02e87a4cebf5f1a6a8
+TME_ABSOLUTE_Correlations_All_304_Primary_Tumours.csv,Byte-identical to raw-input rerun. SHA-256 cd1a614230ecb68818db075a844c160acd7b0a48155512b200376b7dfc9f6a19
+Tumour_vs_Normal_Candidates_Saved_Output.csv,Byte-identical to raw-input rerun. SHA-256 9ba8caac6474a32a19b29ebe553294a355527b7dde59f5297ae346fc38a0a799
+S6_OS_Results_25genes.csv,Byte-identical to raw-input rerun. SHA-256 8ffd007cd8a07aaf54cf5870ab03d21889d3466d97fd2d8257bd89382339bef5
+S6_CINDEX_Results.csv,Byte-identical to raw-input rerun. SHA-256 b3bcc38e555741bcf674b96aefa1f165da05ce6f1936c16e5e89b37093e27b7c
+S6_PH_Diagnostics.csv,Byte-identical to raw-input rerun. SHA-256 10845b90556519caf69e4924496cdb51465a33c2bef3ae89e103c76b8a471f03
+S10_Hallmark_GSEA_Reconstructed.csv,Byte-identical to raw-input rerun. SHA-256 d600bb02356baacab57cadd2a1c570103a83a34561006a6a335297ed0601249c
+Manuscript tables,All four checked against the stated analytic populations and source results.
+Workbook,20 data sheets and index round-trip checked cell by cell against repository CSVs.
+Artwork,All 4 PNG redraws byte-identical to the Word and separate artwork. PDF image objects pixel-identical. Unique Figure 1 legend entries.
+References,13 Crossref records matched. All 12 indexed PubMed articles matched the DOI. One mathematical methods paper has no located PMID.
+Historical 299-tumour stage summaries,25-test BH recomputed from archived P values. Participant-level expression and stage alignment unavailable.
+Proposed GitHub deposit,Fresh copy: all six README commands completed. Outputs passed scripts/check.R. All figure input files cross-checked against the respective released analyses.
+Frozen GDC manifests,"598 public GDC catalogue entries matched UUID, access, released state, filename, byte size and MD5 for 309 count files and 289 masked MAFs."
+External source objects,"All 34 GSE44001 probe rows matched all 300 archived samples, including missingness. All four CGCI expression columns reproduced for 123 patient profiles from 196 libraries."
+Raw-data enrichment script,All four gene rankings had identical symbol order and maximum absolute rho difference below 1e-14 from author-workflow reconstruction.
+Within-cohort scans,648 nominal statistics and all 648 search-adjusted probabilities matched the recovered author results.
+Source integrity,13 conference abstract sentences verified against original PDF text. Both PDF files match by SHA-256. The historical zenodo_archive.zip is HTML content and was excluded.

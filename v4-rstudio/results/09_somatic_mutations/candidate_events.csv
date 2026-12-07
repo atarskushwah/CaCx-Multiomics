@@ -1,0 +1,8 @@
+"Hugo_Symbol","Tumor_Sample_Barcode","Variant_Classification","Chromosome","Start_Position","Reference_Allele","Tumor_Seq_Allele2"
+"DES","TCGA-C5-A902-01A-11D-A37N-09","Splice_Site","chr2","219423775","A","G"
+"LGALS7B","TCGA-Q1-A73P-01A-11D-A32I-09","Missense_Mutation","chr19","38790729","G","A"
+"OGN","TCGA-2W-A8YY-01A-11D-A37N-09","Splice_Site","chr9","92389853","C","T"
+"OGN","TCGA-C5-A1BK-01B-11D-A13W-08","Missense_Mutation","chr9","92393179","C","T"
+"OGN","TCGA-IR-A3LF-01A-21D-A22X-09","Nonsense_Mutation","chr9","92389958","C","A"
+"OGN","TCGA-VS-A8EI-01A-11D-A37N-09","Missense_Mutation","chr9","92389919","G","T"
+"OGN","TCGA-VS-A94X-01A-11D-A387-09","Missense_Mutation","chr9","92389887","G","C"

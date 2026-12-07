@@ -1,0 +1,17 @@
+"Supplement","File","Rows"
+"S14","S14_qc_comparison.csv",4
+"S14","S14_gene_availability.csv",40
+"S14","S14_population_counts.csv",4
+"S15","S15_sample_expression.csv",380
+"S15","S15_summary_min10.csv",100
+"S15","S15_summary_min20.csv",100
+"S15","S15_summary_min30.csv",100
+"S16","S16_cluster_expression.csv",690
+"S16","S16_cluster_marker_scores.csv",300
+"S16","S16_k25_population_agreement.csv",324
+"S17","S17_paired_specimen_effects.csv",140
+"S17","S17_paired_sensitivity_summary.csv",60
+"S17","S17_paired_archive_comparison.csv",140
+"S18","S18_marker_labels.csv",29418
+"S18","S18_cluster_labels.csv",88254
+"S14","S14_specimen_provenance.csv",4

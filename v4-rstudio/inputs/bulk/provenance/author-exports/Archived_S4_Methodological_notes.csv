@@ -1,0 +1,7 @@
+Supplementary Table S4 – methodological notes,
+Scope,Cross-domain sensitivity analyses for the nine genes selected by nominal P<0.05 in the 25-gene stage analysis
+Cohort overlap,"OncoDB CESC substantially overlaps TCGA-CESC; these results are secondary portal-based sensitivity analyses, not external patient-cohort validation."
+Multiplicity,"Benjamini-Hochberg correction was applied within domain across nine genes for tumour-vs-normal expression, stage, grade, survival, HPV status and expression-methylation correlation; stage-associated methylation was corrected across seven evaluable genes."
+Stage methylation,"OGN P=0.0013, q=0.0091 remains significant after BH across seven evaluable genes; S100A8 P=0.044, q=0.154 does not."
+DES/CNN1 stage values,P<1e-20 values are portal-reported and should be retained with source screenshots/exports in the project archive.
+Pairwise correlations,Selected high-correlation pairs are reported descriptively and should not be described as independent validation or direct molecular interaction.

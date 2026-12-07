@@ -1,0 +1,5 @@
+Hugo_Symbol,Frame_Shift_Del,Frame_Shift_Ins,In_Frame_Del,In_Frame_Ins,Missense_Mutation,Nonsense_Mutation,Nonstop_Mutation,Splice_Site,Translation_Start_Site,total,MutatedSamples,AlteredSamples
+DES,0,0,0,0,0,0,0,1,0,1,1,1
+CNN1,0,0,0,0,0,0,0,0,0,0,0,0
+OGN,0,0,0,0,3,1,0,1,0,5,5,5
+LGALS7B,0,0,0,0,1,0,0,0,0,1,1,1

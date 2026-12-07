@@ -1,0 +1,5 @@
+Gene,MAF_files,Observed_tumour_barcodes,Mutated_tumour_barcodes,Distinct_nonsynonymous_events,Variant_classes
+DES,289,289,1,1,Splice_Site
+CNN1,289,289,0,0,
+OGN,289,289,5,5,Splice_Site | Missense_Mutation | Nonsense_Mutation | Missense_Mutation | Missense_Mutation
+LGALS7B,289,289,1,1,Missense_Mutation

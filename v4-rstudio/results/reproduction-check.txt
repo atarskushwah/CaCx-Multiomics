@@ -1,0 +1,195 @@
+RStudio project verification, 7 December 2026
+R 4.6.1 on macOS. All 11 scripts ran in a relocated directory from supplied inputs and an empty results directory. The installed reference package versions and cached Hallmark 2026.1.Hs were used. All 45 regenerated CSVs matched the delivered CSVs byte for byte.
+
+Running scripts/01_single_cell_qc.R
+SHA-256 verified for all 12 input files.
+Reading T1 ...
+Reading T2 ...
+Reading T3 ...
+Reading T4 ...
+ Sample InputCells QCPass ArchivedInput ArchivedPass Match
+     T1      12732   8571         12732         8571  TRUE
+     T2       8818   7076          8818         7076  TRUE
+     T3      14248   6397         14248         6397  TRUE
+     T4      10630   7374         10630         7374  TRUE
+Total retained: 29418 of 46428 
+Unique target matches: 40 of 40 
+Running scripts/02_marker_labels.R
+Scoring T1 ...
+Scoring T2 ...
+Scoring T3 ...
+Scoring T4 ...
+      
+sample Epithelial Fibroblast Contractile Endothelial Myeloid Neutrophil T_NK
+    T1       6502         94          14          38     304          2 1293
+    T2       1595       1323         877        1276     640        187  532
+    T3       5950          3           1           0     106          0  261
+    T4       3896        163          67          47    1029         60 1555
+      
+sample B_plasma Mast Unassigned
+    T1      103   29        192
+    T2       91   78        477
+    T3       12   13         51
+    T4       77   79        401
+Matching archived barcode labels: 29418 of 29418 
+Running scripts/03_specimen_expression.R
+Measuring T1 ...
+Measuring T2 ...
+Measuring T3 ...
+Measuring T4 ...
+sample_expression: 380 rows; largest absolute differences: CP10K 4.55e-13, detection 1.42e-14 percentage points
+summary_min10: 100 rows; largest absolute differences: CP10K 1.71e-13, detection 7.11e-15 percentage points
+summary_min20: 100 rows; largest absolute differences: CP10K 1.71e-13, detection 7.11e-15 percentage points
+summary_min30: 100 rows; largest absolute differences: CP10K 1.71e-13, detection 7.11e-15 percentage points
+All four expression tables match the archive within tolerance.
+Running scripts/04_paired_specimen_effects.R
+41 marker-based rows verified in paired_specimen_effects.csv 
+15 marker-based rows verified in paired_sensitivity_summary.csv 
+Primary comparison: target minus reference, mean CP10K
+    Gene      Target  Reference Sample Difference
+     DES Contractile Epithelial     T2   5.637922
+     DES Contractile Epithelial     T4   0.226121
+    CNN1 Contractile Epithelial     T2   3.626721
+    CNN1 Contractile Epithelial     T4   0.714725
+     OGN  Fibroblast Epithelial     T1   0.009464
+     OGN  Fibroblast Epithelial     T2   1.964183
+     OGN  Fibroblast Epithelial     T4   0.123007
+  LGALS7  Epithelial Fibroblast     T1   0.521764
+  LGALS7  Epithelial Fibroblast     T2   0.460627
+  LGALS7  Epithelial Fibroblast     T4   5.848670
+ LGALS7B  Epithelial Fibroblast     T1   0.158701
+ LGALS7B  Epithelial Fibroblast     T2   0.167223
+ LGALS7B  Epithelial Fibroblast     T4   3.701461
+    Gene N MedianDifference Positive Negative Ties
+    CNN1 2           2.1707        2        0    0
+     DES 2           2.9320        2        0    0
+  LGALS7 3           0.5218        3        0    0
+ LGALS7B 3           0.1672        3        0    0
+     OGN 3           0.1230        3        0    0
+Running scripts/05_cluster_sensitivity.R
+Preparing T1
+T1: fitting 15 clusters
+T1: fitting 25 clusters
+T1: fitting 35 clusters
+Preparing T2
+T2: fitting 15 clusters
+T2: fitting 25 clusters
+T2: fitting 35 clusters
+Preparing T3
+T3: fitting 15 clusters
+T3: fitting 25 clusters
+T3: fitting 35 clusters
+Preparing T4
+T4: fitting 15 clusters
+T4: fitting 25 clusters
+T4: fitting 35 clusters
+R-inferred population counts at k = 25
+      CellType
+Sample B_plasma Contractile Endothelial Epithelial Fibroblast Mast Myeloid T_NK
+    T1       98           0           0       6525        132    0     124 1280
+    T2        0         912        1289       1545       1338   75     723  572
+    T3        0           0           0       6001          0    0      82  314
+    T4      135           0           0       4147        235  110     862 1584
+      CellType
+Sample Unassigned
+    T1        412
+    T2        622
+    T3          0
+    T4        301
+Percent of barcode population labels matching archive at k = 25
+    T1     T2     T3     T4 
+ 99.59  95.01 100.00  96.05 
+Running scripts/06_cluster_paired_effects.R
+Primary R cluster comparisons (k=25, at least 20 cells in each population)
+    Gene Sample TargetCells ReferenceCells Difference
+     DES     T2         912           1545   5.557891
+    CNN1     T2         912           1545   3.446473
+     OGN     T1         132           6525   0.005659
+     OGN     T2        1338           1545   1.856130
+     OGN     T4         235           4147   0.001869
+  LGALS7     T1        6525            132   0.546221
+  LGALS7     T2        1545           1338   0.466005
+  LGALS7     T4        4147            235   6.434644
+ LGALS7B     T1        6525            132   0.167480
+ LGALS7B     T2        1545           1338   0.171500
+ LGALS7B     T4        4147            235   4.248362
+Sensitivity across cluster settings, 20-cell minimum
+      Method    Gene Specimens MedianDifference Positive Negative Ties
+ cluster_k15     DES        T2         5.193365        1        0    0
+ cluster_k25     DES        T2         5.557891        1        0    0
+ cluster_k35     DES        T2         5.199013        1        0    0
+ cluster_k15    CNN1        T2         3.343850        1        0    0
+ cluster_k25    CNN1        T2         3.446473        1        0    0
+ cluster_k35    CNN1        T2         3.242961        1        0    0
+ cluster_k15     OGN  T1,T2,T4         0.005540        2        1    0
+ cluster_k25     OGN  T1,T2,T4         0.005659        3        0    0
+ cluster_k35     OGN  T1,T2,T4         0.005722        3        0    0
+ cluster_k15  LGALS7  T1,T2,T4         0.545887        3        0    0
+ cluster_k25  LGALS7  T1,T2,T4         0.546221        3        0    0
+ cluster_k35  LGALS7  T1,T2,T4         0.550563        3        0    0
+ cluster_k15 LGALS7B  T1,T2,T4         0.175884        3        0    0
+ cluster_k25 LGALS7B  T1,T2,T4         0.171500        3        0    0
+ cluster_k35 LGALS7B  T1,T2,T4         0.179901        3        0    0
+ SameSpecimens DirectionChanges
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+          TRUE                0
+Across 45 cluster settings (gene x k x minimum), groups with different eligible specimens: 0 
+Running scripts/07_figure5.R
+                                     File  MiB
+  results/07_figure5_revised/Figure_5.pdf 0.01
+  results/07_figure5_revised/Figure_5.png 0.42
+ results/07_figure5_revised/Figure_5.tiff 1.74
+Running scripts/08_single_cell_supplement.R
+Retained barcodes verified at all three cluster settings: 29418 
+Heatmap entries verified: 100 per panel 
+Panel c: 24 eligible pairs and 16 ineligible pairs verified 
+Supplement files indexed: 16 
+Running scripts/09_somatic_mutations.R
+Manifest verified: 289 MAF files
+    Gene Observed_tumour_barcodes Mutated_tumour_barcodes
+     DES                      289                       1
+    CNN1                      289                       0
+     OGN                      289                       5
+ LGALS7B                      289                       1
+ Distinct_nonsynonymous_events
+                             1
+                             0
+                             5
+                             1
+All four genes match the archived recount and Table S12.
+Running scripts/10_bulk_core.R
+Stage associations at 5% FDR: unadjusted 9 of 25; histology-adjusted 0 of 25
+Minimum histology-adjusted q: 0.42 
+Verified 28 microenvironment comparisons, 50 TCGA survival fits, 25 proportional-hazards checks, 12 external survival fits and 2 shared-probe contrasts.
+Running scripts/11_secondary_bulk.R
+Running network ...
+Running concordance ...
+Running scan ...
+Running hallmark ...
+Warning messages:
+1: In fgsea::fgsea(pathways = pathways, stats = setNames(r$rho, r$symbol),  :
+  You are trying to run fgseaSimple. It is recommended to use fgseaMultilevel. To run fgseaMultilevel, you need to remove the nperm argument in the fgsea function call.
+2: In fgsea::fgsea(pathways = pathways, stats = setNames(r$rho, r$symbol),  :
+  You are trying to run fgseaSimple. It is recommended to use fgseaMultilevel. To run fgseaMultilevel, you need to remove the nperm argument in the fgsea function call.
+3: In fgsea::fgsea(pathways = pathways, stats = setNames(r$rho, r$symbol),  :
+  You are trying to run fgseaSimple. It is recommended to use fgseaMultilevel. To run fgseaMultilevel, you need to remove the nperm argument in the fgsea function call.
+4: In fgsea::fgsea(pathways = pathways, stats = setNames(r$rho, r$symbol),  :
+  You are trying to run fgseaSimple. It is recommended to use fgseaMultilevel. To run fgseaMultilevel, you need to remove the nperm argument in the fgsea function call.
+Running check ...
+PASS: stage, TME, survival, PH, concordance, cutpoint searches, external cohorts, enrichment, network and shared-probe outputs.
+Verified: 26 concordance models, 648 cutpoint results and 200 Hallmark results.
+Full network model: 8 of 64 associations at 5% FDR.
+Completed all 11 analyses. See results/07_figure5_revised and results/08_single_cell_supplement.
